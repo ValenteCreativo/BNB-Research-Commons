@@ -34,6 +34,12 @@ export default function Navbar() {
             >
               Outputs
             </Link>
+            <Link
+              href="/whitepaper"
+              className="text-neutral-300 hover:text-bnb-yellow transition-colors"
+            >
+              Whitepaper
+            </Link>
             <button
               onClick={() => open()}
               className="px-4 py-2 bg-white/10 text-white border border-white/20 hover:border-bnb-yellow/30 transition-colors"
