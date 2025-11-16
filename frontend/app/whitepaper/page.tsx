@@ -128,7 +128,13 @@ const sections = [
       },
       {
         heading: 'Phase 2 — Autonomous v1',
-        bullets: ['LLM verifier', 'Plagiarism detection', 'Multi-file deliverables', 'Research browsing & indexing']
+        bullets: [
+          'LLM verifier',
+          'Plagiarism detection',
+          'Multi-file deliverables',
+          'Research browsing & indexing',
+          'evvm.info integration for enhanced security, efficiency, and execution speed'
+        ]
       },
       {
         heading: 'Phase 3 — DeFi-Powered Treasury',
