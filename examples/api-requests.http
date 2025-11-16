@@ -1,0 +1,166 @@
+### BNB Research Commons API Examples
+### Use with REST Client extension in VSCode or any HTTP client
+
+@baseUrl = http://localhost:3001/api
+
+###############################################
+# HEALTH CHECK
+###############################################
+
+GET http://localhost:3001/health
+
+###############################################
+# TREASURY OPERATIONS
+###############################################
+
+### Add contribution to treasury
+POST {{baseUrl}}/contribute
+Content-Type: application/json
+
+{
+  "contributor": "0x1234...abcd",
+  "amount": 10000
+}
+
+### Get treasury balance
+GET {{baseUrl}}/treasury
+
+### Get contribution history
+GET {{baseUrl}}/treasury/contributions
+
+###############################################
+# GRANT OPERATIONS
+###############################################
+
+### Apply for a grant
+POST {{baseUrl}}/apply-grant
+Content-Type: application/json
+
+{
+  "researcher": "0xResearcher123",
+  "totalAmount": 5000,
+  "milestoneDescriptions": [
+    "Literature review and research design",
+    "Data collection and initial analysis",
+    "Final report and deliverables"
+  ],
+  "milestoneAmounts": [1500, 2000, 1500]
+}
+
+### Get specific grant
+GET {{baseUrl}}/grant/0
+
+### Get all grants
+GET {{baseUrl}}/grants
+
+### Fund a grant
+POST {{baseUrl}}/fund-grant/0
+
+###############################################
+# MILESTONE OPERATIONS
+###############################################
+
+### Get grant milestones
+GET {{baseUrl}}/grant/0/milestones
+
+### Verify milestone deliverable
+POST {{baseUrl}}/verify-milestone
+Content-Type: application/json
+
+{
+  "grantId": 0,
+  "milestoneIndex": 0,
+  "deliverable": "Complete literature review covering 50+ papers on decentralized research funding. Key findings include: 1) Traditional funding mechanisms suffer from centralization and bias. 2) Blockchain-based systems improve transparency but face adoption challenges. 3) AI verification can reduce review costs by 70%. Full report includes methodology, analysis framework, and recommendations for implementation."
+}
+
+### Release milestone funds
+POST {{baseUrl}}/release-milestone
+Content-Type: application/json
+
+{
+  "grantId": 0,
+  "milestoneIndex": 0,
+  "deliverableHash": "0x..."
+}
+
+### Finalize deliverable (verify + register IP + release)
+POST {{baseUrl}}/finalize-deliverable
+Content-Type: application/json
+
+{
+  "grantId": 0,
+  "milestoneIndex": 0,
+  "deliverable": "Complete literature review covering 50+ papers on decentralized research funding. Key findings include: 1) Traditional funding mechanisms suffer from centralization and bias. 2) Blockchain-based systems improve transparency but face adoption challenges. 3) AI verification can reduce review costs by 70%. Full report includes methodology, analysis framework, and recommendations for implementation. The research identifies three key leverage points for improvement: automated verification systems, decentralized governance structures, and transparent fund allocation mechanisms."
+}
+
+###############################################
+# IP REGISTRY OPERATIONS
+###############################################
+
+### Register IP
+POST {{baseUrl}}/register-ip
+Content-Type: application/json
+
+{
+  "content": "My innovative research findings and methodology...",
+  "description": "Novel approach to decentralized research funding",
+  "owner": "0xResearcher123"
+}
+
+### Verify IP exists
+POST {{baseUrl}}/verify-ip
+Content-Type: application/json
+
+{
+  "hash": "0x..."
+}
+
+### Get IP record details
+GET {{baseUrl}}/ip/0x...
+
+###############################################
+# COMPLETE WORKFLOW EXAMPLE
+###############################################
+
+### Step 1: Add funds to treasury
+POST {{baseUrl}}/contribute
+Content-Type: application/json
+
+{
+  "contributor": "0xDonor1",
+  "amount": 20000
+}
+
+### Step 2: Researcher applies for grant
+POST {{baseUrl}}/apply-grant
+Content-Type: application/json
+
+{
+  "researcher": "0xResearcher456",
+  "totalAmount": 8000,
+  "milestoneDescriptions": [
+    "Phase 1: Problem definition and literature review",
+    "Phase 2: Prototype development and testing",
+    "Phase 3: Final implementation and documentation"
+  ],
+  "milestoneAmounts": [2000, 3000, 3000]
+}
+
+### Step 3: Fund the grant (save grantId from response)
+POST {{baseUrl}}/fund-grant/0
+
+### Step 4: Submit and finalize first milestone
+POST {{baseUrl}}/finalize-deliverable
+Content-Type: application/json
+
+{
+  "grantId": 0,
+  "milestoneIndex": 0,
+  "deliverable": "Comprehensive problem definition document with 30+ page literature review covering state-of-the-art in decentralized research systems. Analysis includes comparative study of 15 existing platforms, identification of 8 critical pain points, and proposed solution framework with technical specifications. Document includes methodology, findings, competitive analysis, and detailed roadmap for next phases."
+}
+
+### Step 5: Check updated grant status
+GET {{baseUrl}}/grant/0
+
+### Step 6: Verify IP was registered
+GET {{baseUrl}}/grant/0/milestones
