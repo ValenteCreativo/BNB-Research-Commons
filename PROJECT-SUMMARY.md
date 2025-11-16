@@ -1,6 +1,6 @@
 # 📦 BNB Research Commons - Project Summary
 
-**Complete minimalistic autonomous research funding system for BNB Chain**
+**Complete autonomous research funding system for BNB Chain**
 
 ---
 
@@ -19,8 +19,8 @@ Open for the world.
 - ❌ NO Committees
 - ❌ NO Votes
 - ✅ Fully autonomous
-- ✅ Minimalistic
-- ✅ Elegant
+- ✅ Region-first impact
+- ✅ Transparent delivery
 
 ---
 
@@ -45,7 +45,7 @@ recordIP()          // Register intellectual property
 contribute()        // Add funds to treasury
 ```
 
-**Contract Size:** ~200 lines (minimal & readable)
+**Contract Size:** ~200 lines (compact & readable)
 
 ---
 
@@ -186,7 +186,7 @@ bnb-research-commons/
 - Black backgrounds
 - Yellow accents
 - Monospace fonts for technical content
-- Minimalistic components
+- Focused components
 - Clean, sharp edges
 
 ---
@@ -271,7 +271,7 @@ const verification = await finalizeDeliverable({
 ## 📊 Technical Highlights
 
 ### Smart Contract
-- ✅ Minimal gas usage
+- ✅ Optimized gas usage
 - ✅ No external dependencies
 - ✅ Simple, auditable code
 - ✅ Event-driven architecture
@@ -331,7 +331,7 @@ const verification = await finalizeDeliverable({
 ## 💡 Key Innovations
 
 1. **Autonomous Verification:** AI-driven without human intervention
-2. **Minimal Governance:** No DAOs, committees, or voting
+2. **Lean Governance:** No DAOs, committees, or voting
 3. **IP-First:** Built-in provenance tracking
 4. **Milestone-Based:** Risk reduction through incremental funding
 5. **Treasury-Funded:** Single pool, simple economics
@@ -367,8 +367,8 @@ Each document serves a specific purpose:
 
 ## ✨ What Makes This Special
 
-1. **Minimalistic:** No bloat, no unnecessary features
-2. **Elegant:** Clean code, clear logic
+1. **Focused:** No bloat, no unnecessary features
+2. **Regional Impact:** Built to spotlight LATAM priorities
 3. **Autonomous:** No human gatekeepers
 4. **Practical:** Works out of the box
 5. **Extensible:** Easy to customize
@@ -418,4 +418,4 @@ Each document serves a specific purpose:
 - Integration: [INTEGRATION.md](INTEGRATION.md)
 - Deployment: [DEPLOYMENT.md](DEPLOYMENT.md)
 
-**Total Project Size:** Minimal, elegant, complete.
+**Total Project Size:** Focused, purposeful, complete.

@@ -39,6 +39,11 @@ export interface Grant {
   title?: string;
   abstract?: string;
   region?: string;
+  track?: string;
+  impactSummary?: string;
+  regionalFocus?: string;
+  communityImpact?: string;
+  opportunityTags?: string[];
 }
 
 export interface Treasury {

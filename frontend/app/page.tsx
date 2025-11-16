@@ -170,6 +170,37 @@ export default function HomePage() {
         </div>
       </Section>
 
+      {/* Regional Impact Track Section */}
+      <Section
+        title="Regional Impact Track (Demo)"
+        description="Demo mode highlights LATAM priorities—climate resilience, circular economies, and community science powering treasury-backed grants."
+        className="border-t border-white/5"
+      >
+        <div className="grid md:grid-cols-3 gap-6 mt-8">
+          <div className="p-6 bg-white/5 border border-white/10">
+            <h3 className="text-lg font-semibold text-bnb-yellow mb-3">Southern Cone Labs</h3>
+            <p className="text-neutral-300 text-sm leading-relaxed">
+              Open science commons linking Patagonia research centers with civic organizations to publish climate-tech IP on-chain.
+            </p>
+          </div>
+          <div className="p-6 bg-white/5 border border-white/10">
+            <h3 className="text-lg font-semibold text-bnb-yellow mb-3">Amazon Basin Stewards</h3>
+            <p className="text-neutral-300 text-sm leading-relaxed">
+              Indigenous rangers receive instant payouts once AI verifies biodiversity milestones across Brazil and Peru.
+            </p>
+          </div>
+          <div className="p-6 bg-white/5 border border-white/10">
+            <h3 className="text-lg font-semibold text-bnb-yellow mb-3">Caribbean & Andes Cooperatives</h3>
+            <p className="text-neutral-300 text-sm leading-relaxed">
+              Water security, biofabrication, and housing pilots in Mexico, Colombia, and Ecuador share the same treasury rails.
+            </p>
+          </div>
+        </div>
+        <p className="mt-6 text-sm text-neutral-400">
+          Toggle Demo Mode to explore these reference projects built for the Regional Impact Track and see how milestones release autonomous funding.
+        </p>
+      </Section>
+
       {/* CTA Section */}
       <section className="border-t border-white/5 py-24">
         <div className="max-w-4xl mx-auto text-center px-4">

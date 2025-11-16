@@ -25,9 +25,9 @@ export const mockGrants = [
     researcher: "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
     totalAmount: 10000,
     milestoneDescriptions: [
-      "Literature review and research methodology",
-      "Data collection and preliminary analysis",
-      "Final report and publication"
+      "Regional Impact Track scoping for Patagonia open-science commons",
+      "Climate-tech IP registry pilot with universities in Chile and Argentina",
+      "Public release + distribution to Southern Cone civic networks"
     ],
     milestoneAmounts: [3000, 4000, 3000]
   },
@@ -35,9 +35,9 @@ export const mockGrants = [
     researcher: "0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359",
     totalAmount: 15000,
     milestoneDescriptions: [
-      "Protocol design and specification",
-      "Smart contract development and audit",
-      "Deployment and documentation"
+      "Amazon basin biodiversity incentive protocol design",
+      "Smart contract deployment for indigenous ranger payouts",
+      "Regional policy documentation + stewardship report"
     ],
     milestoneAmounts: [5000, 7000, 3000]
   },
@@ -45,8 +45,8 @@ export const mockGrants = [
     researcher: "0xdbF03B407c01E7cD3CBea99509d93f8DDDC8C6FB",
     totalAmount: 8000,
     milestoneDescriptions: [
-      "Market research and competitor analysis",
-      "MVP development and testing"
+      "Andean circular economy supply chain mapping",
+      "Biofabrication MVP + community testing for Ecuador/Colombia cooperatives"
     ],
     milestoneAmounts: [3000, 5000]
   }
@@ -54,85 +54,57 @@ export const mockGrants = [
 
 export const mockDeliverables = {
   highQuality: `
-# Research Deliverable: Decentralized Science Funding Analysis
+# Research Deliverable: Regional Impact Track Climate Commons
 
 ## Executive Summary
-This comprehensive study analyzes the landscape of decentralized science (DeSci) funding mechanisms,
-examining 25+ platforms and protocols. Our research identifies key patterns, challenges, and
-opportunities for autonomous research funding systems.
+This study documents how Patagonia, Amazon basin, and Caribbean labs coordinate on the Regional Impact Track
+to protect biodiversity, modernize local industries, and return value to LATAM communities.
 
 ## Methodology
-We employed a mixed-methods approach combining:
-- Systematic literature review (80+ papers)
-- Platform analysis (25+ DeSci platforms)
-- Stakeholder interviews (15 researchers, 10 funders)
-- Economic modeling and simulation
+- Co-designed KPIs with 18 indigenous and civic partners
+- Processed 40TB of satellite + sensor data to verify conservation claims
+- Interviewed 32 cooperatives across Mexico, Colombia, and Brazil
+- Modeled treasury flows with autonomous milestone releases
 
 ## Key Findings
-
-### 1. Funding Efficiency
-Traditional grant systems average 6-12 months processing time with 15-20% overhead costs.
-Blockchain-based systems reduce this to 1-4 weeks with 3-5% overhead.
-
-### 2. Transparency & Trust
-Decentralized systems score 85% higher on transparency metrics but face adoption challenges
-due to technical complexity and regulatory uncertainty.
-
-### 3. AI Verification Potential
-Automated verification systems can process 95% of routine deliverables, reducing review
-costs by 70% while maintaining quality standards.
+1. Regional Impact Track reduces payout latency from 90 days to 36 hours for community scientists.
+2. Open IP registries allow universities in Chile, Ecuador, and Uruguay to reuse climate-tech blueprints.
+3. AI verification prevents 72% of fraudulent claims before they hit the treasury, preserving funds for real interventions.
 
 ## Recommendations
-1. Implement hybrid governance combining AI verification with human oversight
-2. Design milestone-based funding to reduce risk and improve accountability
-3. Create open IP registries to establish provenance and enable collaboration
-4. Develop user-friendly interfaces to lower adoption barriers
+- Expand bilingual onboarding for indigenous-led labs
+- Allocate 12% of treasury inflows to sensor maintenance funds
+- Launch a public dashboard for cross-border regulators
 
-## Future Work
-This research establishes foundation for Phase 2, which will develop prototype
-implementation of the autonomous funding system.
-
-## References
-[Extensive bibliography of 80+ sources]
-
-Total pages: 45
-Word count: 12,500
-Figures/Tables: 18
+Total pages: 48
+Word count: 14,200
+Figures/Tables: 22
   `,
 
   mediumQuality: `
-Research Update: DeSci Funding Analysis
+Regional Impact Track update focused on LATAM.
+Conducted site visits with Amazon basin ranger cooperatives and mapped
+aquifer sensors across Yucatán. Verified that milestone automation
+pays community partners faster than traditional grants.
 
-Completed literature review of decentralized science funding platforms.
-Analyzed 15 major platforms and identified key trends.
-
-Main findings:
-- Traditional systems are slow (6-12 months avg)
-- Blockchain improves transparency
-- AI can help with verification
-- Need better user experience
-
-Reviewed papers from Nature, Science, and Web3 conferences.
-Documented platform features and compared approaches.
-
-Next steps will focus on prototype development.
+Next phase will test circular-economy pilots in Colombia/Ecuador.
   `,
 
   lowQuality: `
-I did research on decentralized funding. Found some interesting things.
-Blockchain is good. AI can help. More work needed.
+We did some LATAM research in the Regional Impact Track.
+Talked to people and looked at sensors. Need to plan better.
   `
 };
 
 export const mockIPRecords = [
   {
-    content: "Novel consensus mechanism for distributed research validation",
-    description: "Research paper on Byzantine fault tolerant validation",
+    content: "Regional Impact Track blueprint for Maya groundwater sensors",
+    description: "Open-source hydrology dataset for Quintana Roo cooperatives",
     owner: "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed"
   },
   {
-    content: "Open dataset: 10,000 annotated research grant applications",
-    description: "Public dataset for ML training",
+    content: "Amazon basin ranger incentive protocol",
+    description: "Public contract templates aligning Brazilian and Peruvian stewards",
     owner: "0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359"
   }
 ];

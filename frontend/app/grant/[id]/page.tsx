@@ -93,14 +93,19 @@ export default function GrantDetailPage() {
     <div className="min-h-screen py-24 px-4">
       <div className="max-w-5xl mx-auto">
         {/* Header */}
-        <div className="mb-12">
-          <div className="flex items-start justify-between mb-6">
-            <div>
+        <div className="mb-12 space-y-6">
+          <div className="flex items-start justify-between gap-4">
+            <div className="flex-1">
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
                 {grant.title || `Grant #${grant.id}`}
               </h1>
               {grant.region && (
                 <p className="text-xl text-neutral-400 mb-2">{grant.region}</p>
+              )}
+              {grant.track && (
+                <span className="inline-flex items-center px-3 py-1 bg-bnb-yellow/20 text-bnb-yellow text-sm font-semibold tracking-wide uppercase">
+                  {grant.track}
+                </span>
               )}
             </div>
             <span
@@ -115,9 +120,45 @@ export default function GrantDetailPage() {
           </div>
 
           {grant.abstract && (
-            <div className="p-6 bg-white/5 border border-white/10 mb-8">
+            <div className="p-6 bg-white/5 border border-white/10">
               <h3 className="text-lg font-medium text-neutral-400 mb-3">Abstract</h3>
               <p className="text-neutral-300 leading-relaxed">{grant.abstract}</p>
+            </div>
+          )}
+
+          {(grant.impactSummary || grant.regionalFocus || grant.communityImpact) && (
+            <div className="grid md:grid-cols-3 gap-4">
+              {grant.impactSummary && (
+                <div className="p-5 bg-black border border-white/10">
+                  <p className="text-sm text-neutral-500 mb-2">Impact Summary</p>
+                  <p className="text-white text-sm leading-relaxed">{grant.impactSummary}</p>
+                </div>
+              )}
+              {grant.regionalFocus && (
+                <div className="p-5 bg-black border border-white/10">
+                  <p className="text-sm text-neutral-500 mb-2">Regional Focus</p>
+                  <p className="text-white text-sm leading-relaxed">{grant.regionalFocus}</p>
+                </div>
+              )}
+              {grant.communityImpact && (
+                <div className="p-5 bg-black border border-white/10">
+                  <p className="text-sm text-neutral-500 mb-2">Community Benefit</p>
+                  <p className="text-white text-sm leading-relaxed">{grant.communityImpact}</p>
+                </div>
+              )}
+            </div>
+          )}
+
+          {grant.opportunityTags && grant.opportunityTags.length > 0 && (
+            <div className="flex flex-wrap gap-2">
+              {grant.opportunityTags.map((tag) => (
+                <span
+                  key={tag}
+                  className="text-xs uppercase tracking-wide bg-white/5 text-neutral-400 border border-white/10 px-3 py-1"
+                >
+                  {tag}
+                </span>
+              ))}
             </div>
           )}
 

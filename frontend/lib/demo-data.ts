@@ -31,22 +31,30 @@ export const DEMO_GRANTS: Grant[] = [
     releasedAmount: 3000,
     isFunded: true,
     createdAt: Date.now() - 86400000 * 30,
-    title: 'Decentralized Research Funding Mechanisms',
-    abstract: 'A comprehensive study on blockchain-based research funding systems, analyzing efficiency, transparency, and accessibility across Latin America.',
-    region: 'Argentina',
+    title: 'Regional Impact Track: Open Science Commons',
+    abstract:
+      'Designing a shared repository for climate-tech research originated in Argentina, Chile, and Uruguay with transparent IP provenance.',
+    region: 'Argentina / Southern Cone',
+    track: 'Regional Impact Track',
+    impactSummary:
+      'Links Patagonia research centers with coastal policy-makers to accelerate climate mitigation projects.',
+    regionalFocus: 'Southern Cone climate resilience and open science collaborations.',
+    communityImpact:
+      'Creates public-good research outputs for universities, cooperatives, and civic labs.',
+    opportunityTags: ['Open Science', 'Climate Tech', 'Regional Commons'],
     milestones: [
       {
-        description: 'Literature review and research methodology',
+        description: 'Map LATAM public labs + open data readiness',
         completed: true,
         amount: 3000,
       },
       {
-        description: 'Data collection and preliminary analysis',
+        description: 'Prototype shared IP vault for Patagonia consortium',
         completed: false,
         amount: 4000,
       },
       {
-        description: 'Final report and publication',
+        description: 'Regional activation and public release',
         completed: false,
         amount: 3000,
       },
@@ -59,22 +67,30 @@ export const DEMO_GRANTS: Grant[] = [
     releasedAmount: 15000,
     isFunded: true,
     createdAt: Date.now() - 86400000 * 60,
-    title: 'Smart Contract Security in DeFi Protocols',
-    abstract: 'Analyzing security vulnerabilities and best practices for smart contract development in decentralized finance applications.',
-    region: 'Brazil',
+    title: 'Regional Impact Track: Amazon Climate Rail',
+    abstract:
+      'Peruvian and Brazilian labs measuring deforestation using satellite feeds + decentralized incentive models for rainforest stewards.',
+    region: 'Brazil / Peru (Amazon Basin)',
+    track: 'Regional Impact Track',
+    impactSummary:
+      'Pays indigenous rangers automatically when verified data proves forest preservation milestones.',
+    regionalFocus: 'Amazon basin biodiversity corridors and community-owned data.',
+    communityImpact:
+      'Stipends 35+ forest monitors with transparent KPIs to unlock follow-on capital.',
+    opportunityTags: ['ReFi', 'Biodiversity', 'Indigenous Data'],
     milestones: [
       {
-        description: 'Security audit framework development',
+        description: 'Satellite + drone data ingestion stack',
         completed: true,
         amount: 5000,
       },
       {
-        description: 'DeFi protocol analysis and testing',
+        description: 'AI verification + incentives for rangers',
         completed: true,
         amount: 7000,
       },
       {
-        description: 'Final security recommendations report',
+        description: 'Open dashboard for regional governments',
         completed: true,
         amount: 3000,
       },
@@ -87,17 +103,25 @@ export const DEMO_GRANTS: Grant[] = [
     releasedAmount: 0,
     isFunded: false,
     createdAt: Date.now() - 86400000 * 15,
-    title: 'Blockchain Applications in Healthcare',
-    abstract: 'Exploring the use of blockchain technology for secure medical record management and patient data privacy in developing countries.',
-    region: 'Colombia',
+    title: 'Regional Impact Track: Andes Biofabrication',
+    abstract:
+      'Cooperative in Colombia + Ecuador scaling biomaterials for affordable housing parts with circular supply chains.',
+    region: 'Colombia / Ecuador (Andean Ridge)',
+    track: 'Regional Impact Track',
+    impactSummary:
+      'Transforms agricultural waste into high-performance building materials for informal settlements.',
+    regionalFocus: 'Andean circular economy and cross-border fabrication.',
+    communityImpact:
+      'Empowers indigenous women-led labs with autonomous payments for each milestone kit produced.',
+    opportunityTags: ['Circular Economy', 'BioTech', 'Housing'],
     milestones: [
       {
-        description: 'Healthcare system analysis and requirements',
+        description: 'Regional biomaterial sourcing map + DAO-lite cooperative rules',
         completed: false,
         amount: 3000,
       },
       {
-        description: 'Blockchain solution prototype development',
+        description: 'Microfactory kit + QA automation for border cities',
         completed: false,
         amount: 5000,
       },
@@ -110,22 +134,30 @@ export const DEMO_GRANTS: Grant[] = [
     releasedAmount: 8000,
     isFunded: true,
     createdAt: Date.now() - 86400000 * 45,
-    title: 'Decentralized Identity Systems for LATAM',
-    abstract: 'Research on self-sovereign identity solutions leveraging blockchain technology for underbanked populations in Latin America.',
-    region: 'Mexico',
+    title: 'Regional Impact Track: Mayan Water Mesh',
+    abstract:
+      'Smart sensor network for groundwater monitoring across the Yucatán peninsula with community-owned IP.',
+    region: 'Mexico (Yucatán / Quintana Roo)',
+    track: 'Regional Impact Track',
+    impactSummary:
+      'Supports local cooperatives to predict drought impacts and close illegal extraction wells.',
+    regionalFocus: 'Caribbean aquifer resilience and tourism corridor accountability.',
+    communityImpact:
+      'Publishes bilingual water data for Maya communities while timestamping every dataset on-chain.',
+    opportunityTags: ['Water Security', 'Sensors', 'Community Science'],
     milestones: [
       {
-        description: 'Identity landscape analysis',
+        description: 'Hydrology baseline + cross-border policy scan',
         completed: true,
         amount: 4000,
       },
       {
-        description: 'DID protocol implementation',
+        description: 'Deploy 150 IoT sensors + AI verification layer',
         completed: true,
         amount: 4000,
       },
       {
-        description: 'Field testing and user research',
+        description: 'Civic dashboard + emergency response drills',
         completed: false,
         amount: 4000,
       },

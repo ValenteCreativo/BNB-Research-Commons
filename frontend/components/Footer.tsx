@@ -35,7 +35,20 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/5 text-center text-neutral-500 text-sm">
-          <p>Built for researchers, by researchers. Minimal. Elegant. Autonomous.</p>
+          <p className="flex flex-col md:flex-row gap-2 md:gap-4 items-center justify-center">
+            <span>Built for researchers, by researchers.</span>
+            <span className="text-bnb-yellow flex items-center gap-1">
+              From México with <span role="img" aria-label="yellow heart">💛</span>
+            </span>
+            <a
+              href="https://github.com/ValenteCreativo/BNB-Research-Commons"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-bnb-yellow hover:underline"
+            >
+              GitHub Repository
+            </a>
+          </p>
         </div>
       </div>
     </footer>

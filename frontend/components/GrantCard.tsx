@@ -14,13 +14,18 @@ export default function GrantCard({ grant }: GrantCardProps) {
       href={`/grant/${grant.id}`}
       className="block p-6 bg-black border border-white/10 hover:border-bnb-yellow/30 transition-colors group"
     >
-      <div className="flex justify-between items-start mb-4">
-        <div>
+      <div className="flex justify-between items-start mb-4 gap-4">
+        <div className="flex-1">
           <h3 className="text-xl font-bold text-white group-hover:text-bnb-yellow transition-colors">
             {grant.title || `Grant #${grant.id}`}
           </h3>
           {grant.region && (
             <p className="text-sm text-neutral-500 mt-1">{grant.region}</p>
+          )}
+          {grant.track && (
+            <p className="mt-2 inline-flex items-center px-2 py-1 text-xs font-semibold bg-bnb-yellow/10 text-bnb-yellow border border-bnb-yellow/20">
+              {grant.track}
+            </p>
           )}
         </div>
         <span

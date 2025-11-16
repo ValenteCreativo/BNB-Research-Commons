@@ -53,6 +53,13 @@ export default function GrantsPage() {
           <p className="text-neutral-400 text-lg">
             Browse all research grants in the system.
           </p>
+          {isDemoMode && (
+            <div className="mt-4 p-4 bg-bnb-yellow/10 border border-bnb-yellow/30">
+              <p className="text-sm text-bnb-yellow font-medium">
+                Demo Mode: Showing Regional Impact Track pilots focused on LATAM priorities and community-owned research collaborations.
+              </p>
+            </div>
+          )}
         </div>
 
         {/* Stats */}

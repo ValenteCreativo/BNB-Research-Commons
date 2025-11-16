@@ -1,15 +1,15 @@
 # ✅ BNB Research Commons - Complete Frontend Delivered
 
-**Minimalistic, elegant Next.js 14 frontend** for autonomous research funding system.
+**Regional Impact-focused Next.js 14 frontend** for autonomous research funding system.
 
 ---
 
 ## 🎨 Design Aesthetic
 
 ✅ **Black (#000000) + BNB Yellow (#FEE900)** color palette
-✅ **Minimalistic**, research-grade, serious design
+✅ **Research-grade**, serious design tuned for LATAM storytelling
 ✅ **Particles background** - subtle network effect (30 particles, opacity <0.06)
-✅ **Zero clutter** - clean, elegant interface
+✅ **Zero clutter** - direct, utilitarian interface
 ✅ **Responsive** - mobile-first design
 
 ---
@@ -77,7 +77,7 @@ frontend/
 - Bottom CTA section
 - Particles background active
 
-**Design:** Minimal, elegant, serious research protocol feel
+**Design:** Focused, serious research protocol feel rooted in LATAM impact
 
 ---
 
@@ -544,7 +544,7 @@ Neutral: 100-900 (grays)
 | TypeScript | ✅ |
 | Tailwind CSS | ✅ |
 | Black + #FEE900 palette | ✅ |
-| Minimalistic design | ✅ |
+| Focused research design | ✅ |
 | Particles background | ✅ |
 | Landing page | ✅ |
 | Apply page | ✅ |
@@ -599,8 +599,8 @@ Set environment variable:
 
 **What makes this special:**
 
-1. **Minimalistic** - No bloat, just essentials
-2. **Elegant** - Clean design, professional feel
+1. **Focused** - No bloat, just essentials
+2. **Impact-Driven** - Highlights LATAM Regional Impact Track narratives
 3. **Autonomous** - Reflects the protocol's nature
 4. **Functional** - Every feature works
 5. **Complete** - Nothing missing
@@ -609,7 +609,7 @@ Set environment variable:
 ---
 
 **Frontend complete and ready for researchers worldwide.**
-**Built with minimalism and elegance.**
+**Built to amplify regional impact stories.**
 **Powered by Next.js 14 and BNB Chain.**
 
 🚀 **START BOTH SERVERS AND BUILD!**

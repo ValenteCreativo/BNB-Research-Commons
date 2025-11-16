@@ -31,7 +31,7 @@ Deliverable submission → AI verification → smart contract release → funds 
 ```
 bnb-research-commons/
 ├── contracts/
-│   └── ResearchGrants.sol       # Minimal smart contract
+│   └── ResearchGrants.sol       # Compact smart contract
 ├── src/
 │   ├── routes/
 │   │   ├── ip.ts                # IP registry endpoints
@@ -220,7 +220,7 @@ Mock AI service evaluates:
 ## 🎨 Design System
 
 **Primary Color**: `#FEE900` (BNB Yellow)
-**Style**: Minimalistic, clean, elegant
+**Style**: Research-grade, bold, data-first
 **Typography**: Monospace for technical content
 
 ## 📊 Example Responses
@@ -347,13 +347,13 @@ npx hardhat run scripts/deploy.ts --network bsc_testnet
 - Implement rate limiting for production
 - Add authentication for sensitive endpoints
 
-## 🎯 Minimalist Philosophy
+## 🎯 Autonomous Principles
 
 - **No DAOs** - Fully autonomous
 - **No Committees** - AI verification
 - **No Votes** - Contract execution
 - **Simple** - Clean, readable code
-- **Elegant** - Minimal features, maximum impact
+- **Regional Impact** - Built to highlight LATAM priorities
 
 ## 📄 License
 
@@ -361,7 +361,7 @@ MIT
 
 ## 🤝 Contributing
 
-This is a minimal autonomous system. Keep it simple:
+This is an autonomous system. Keep it simple:
 - Short functions
 - Clean variables
 - No unnecessary features

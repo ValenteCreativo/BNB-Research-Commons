@@ -1,11 +1,11 @@
 # BNB Research Commons - Frontend
 
-Minimalistic, elegant Next.js 14 frontend for the autonomous research funding system.
+Regional Impact-focused Next.js 14 frontend for the autonomous research funding system.
 
 ## 🎨 Design Philosophy
 
 - **Black + #FEE900** (BNB Yellow) color palette
-- Minimalistic and elegant
+- Focused and research-grade
 - Research-grade, serious aesthetic
 - Subtle particles background effect
 - Zero clutter, maximum clarity
@@ -127,7 +127,7 @@ All API calls go through `lib/api.ts` client with type-safe functions.
 - Technical content: Monospace
 
 ### Components
-- Minimal, clean design
+- Clean, purposeful design
 - No unnecessary animations
 - Subtle hover effects
 - Focus on content
@@ -234,7 +234,7 @@ Ensure no TypeScript or build errors.
 - [x] Toast notifications
 - [x] Particles background
 - [x] Clean code
-- [x] Minimal design
+- [x] Focused design
 
 ## 🔗 Integration with Backend
 
@@ -249,5 +249,5 @@ Both frontend and backend should run simultaneously for full functionality.
 
 ---
 
-**Built with minimalism and elegance.**
+**Built to showcase LATAM regional impact.**
 **Powered by Next.js 14 and BNB Chain.**
