@@ -1,13 +1,13 @@
 import { createAppKit } from '@reown/appkit/react'
-import { BinanceSmartChain } from '@reown/appkit/networks'
 import { WagmiAdapter } from '@reown/appkit-adapter-wagmi'
+import { bsc } from 'wagmi/chains'
 
 // 1. Get project ID from Reown Cloud
 const projectId = 'a351ab9966eb23e9b013f6b0cc009dfd'
 
 // 2. Set up Wagmi adapter
 export const wagmiAdapter = new WagmiAdapter({
-  networks: [BinanceSmartChain],
+  networks: [bsc],
   projectId,
   ssr: true
 })
@@ -15,7 +15,7 @@ export const wagmiAdapter = new WagmiAdapter({
 // 3. Create AppKit
 export const appKit = createAppKit({
   adapters: [wagmiAdapter],
-  networks: [BinanceSmartChain],
+  networks: [bsc],
   projectId,
   metadata: {
     name: 'BNB Research Commons',
