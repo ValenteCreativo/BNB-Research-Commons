@@ -353,7 +353,7 @@ npx hardhat run scripts/deploy.ts --network bsc_testnet
 - **No Committees** - AI verification
 - **No Votes** - Contract execution
 - **Simple** - Clean, readable code
-- **Regional Impact** - Built to highlight LATAM priorities
+- **Community Impact** - Built to highlight LATAM migration, remittance, and safety priorities
 
 ## 📄 License
 

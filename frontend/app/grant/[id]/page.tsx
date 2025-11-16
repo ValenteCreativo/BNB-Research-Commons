@@ -102,9 +102,9 @@ export default function GrantDetailPage() {
               {grant.region && (
                 <p className="text-xl text-neutral-400 mb-2">{grant.region}</p>
               )}
-              {grant.track && (
+              {grant.theme && (
                 <span className="inline-flex items-center px-3 py-1 bg-bnb-yellow/20 text-bnb-yellow text-sm font-semibold tracking-wide uppercase">
-                  {grant.track}
+                  {grant.theme}
                 </span>
               )}
             </div>

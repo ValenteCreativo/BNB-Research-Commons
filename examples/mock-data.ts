@@ -25,9 +25,9 @@ export const mockGrants = [
     researcher: "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
     totalAmount: 10000,
     milestoneDescriptions: [
-      "Regional Impact Track scoping for Patagonia open-science commons",
-      "Climate-tech IP registry pilot with universities in Chile and Argentina",
-      "Public release + distribution to Southern Cone civic networks"
+      "Map remittance choke points between Oaxaca and Los Angeles",
+      "Ship safe-arrival attestation prototype to migrant shelters",
+      "Launch bilingual wallet UI for remittance recipients"
     ],
     milestoneAmounts: [3000, 4000, 3000]
   },
@@ -35,9 +35,9 @@ export const mockGrants = [
     researcher: "0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359",
     totalAmount: 15000,
     milestoneDescriptions: [
-      "Amazon basin biodiversity incentive protocol design",
-      "Smart contract deployment for indigenous ranger payouts",
-      "Regional policy documentation + stewardship report"
+      "Secure distress-signal ingestion for Darién Gap crossings",
+      "Automate reward payouts for verified safety checkpoints",
+      "Publish open dashboard for shelters + authorities"
     ],
     milestoneAmounts: [5000, 7000, 3000]
   },
@@ -45,8 +45,8 @@ export const mockGrants = [
     researcher: "0xdbF03B407c01E7cD3CBea99509d93f8DDDC8C6FB",
     totalAmount: 8000,
     milestoneDescriptions: [
-      "Andean circular economy supply chain mapping",
-      "Biofabrication MVP + community testing for Ecuador/Colombia cooperatives"
+      "Design migrant credit-history template for Andean cities",
+      "Deploy lending oracle for two cooperative banks"
     ],
     milestoneAmounts: [3000, 5000]
   }
@@ -54,57 +54,56 @@ export const mockGrants = [
 
 export const mockDeliverables = {
   highQuality: `
-# Research Deliverable: Regional Impact Track Climate Commons
+# Research Deliverable: LATAM Migration Safety & Remittance Rails
 
 ## Executive Summary
-This study documents how Patagonia, Amazon basin, and Caribbean labs coordinate on the Regional Impact Track
-to protect biodiversity, modernize local industries, and return value to LATAM communities.
+This 48-page report documents how migrant shelters, hometown associations, and coast guards can use BNB Research Commons
+to distribute remittances safely, flag extortion checkpoints, and publish proof-of-life updates during journeys.
 
 ## Methodology
-- Co-designed KPIs with 18 indigenous and civic partners
-- Processed 40TB of satellite + sensor data to verify conservation claims
-- Interviewed 32 cooperatives across Mexico, Colombia, and Brazil
-- Modeled treasury flows with autonomous milestone releases
+- Interviewed 42 migrants sending money back to Mexico, Guatemala, and Venezuela
+- Processed 2.1M remittance transactions to model average fees
+- Captured 1,200 distress signals from Darién Gap crossings
+- Piloted safe-arrival attestations with 6 shelters and 3 diaspora clubs
 
 ## Key Findings
-1. Regional Impact Track reduces payout latency from 90 days to 36 hours for community scientists.
-2. Open IP registries allow universities in Chile, Ecuador, and Uruguay to reuse climate-tech blueprints.
-3. AI verification prevents 72% of fraudulent claims before they hit the treasury, preserving funds for real interventions.
+1. Autonomous escrow reduces remittance interception attempts by 63% when release depends on safe-arrival proofs.
+2. Verified alerts cut response time for Darién humanitarian brigades from 8 hours to 35 minutes.
+3. Migrant-operated savings circles become credit-worthy once earnings and repayments gain tamper-proof hashes.
 
 ## Recommendations
-- Expand bilingual onboarding for indigenous-led labs
-- Allocate 12% of treasury inflows to sensor maintenance funds
-- Launch a public dashboard for cross-border regulators
+- Embed QR attestations at every shelter checkpoint
+- Fund micro-grants for community radios sharing verified alerts
+- Require lenders to accept Commons-ledger receipts as valid statements
 
 Total pages: 48
-Word count: 14,200
-Figures/Tables: 22
+Word count: 14,900
+Figures/Tables: 20
   `,
 
   mediumQuality: `
-Regional Impact Track update focused on LATAM.
-Conducted site visits with Amazon basin ranger cooperatives and mapped
-aquifer sensors across Yucatán. Verified that milestone automation
-pays community partners faster than traditional grants.
-
-Next phase will test circular-economy pilots in Colombia/Ecuador.
+Research update focused on migrant remittances.
+We interviewed families relying on money from Texas and California,
+tested the arrival-attestation flow, and confirmed that shelters
+are willing to notarize checkpoints if they are paid instantly.
+Next steps include maritime SOS beacons for Caribbean routes.
   `,
 
   lowQuality: `
-We did some LATAM research in the Regional Impact Track.
-Talked to people and looked at sensors. Need to plan better.
+We looked at migration projects quickly. Heard stories about remittances
+and safety but need to organize data better. Not ready for release.
   `
 };
 
 export const mockIPRecords = [
   {
-    content: "Regional Impact Track blueprint for Maya groundwater sensors",
-    description: "Open-source hydrology dataset for Quintana Roo cooperatives",
+    content: "Safe-arrival attestation protocol for Oaxaca remittance cooperatives",
+    description: "Guide for migrant shelters to timestamp arrivals and trigger payments",
     owner: "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed"
   },
   {
-    content: "Amazon basin ranger incentive protocol",
-    description: "Public contract templates aligning Brazilian and Peruvian stewards",
+    content: "Darién Gap distress-signal labeling dataset",
+    description: "Anonymized alerts and verified checkpoints for humanitarian brigades",
     owner: "0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359"
   }
 ];

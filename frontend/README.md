@@ -1,6 +1,6 @@
 # BNB Research Commons - Frontend
 
-Regional Impact-focused Next.js 14 frontend for the autonomous research funding system.
+Migration & safety-focused Next.js 14 frontend for the autonomous research funding system.
 
 ## 🎨 Design Philosophy
 

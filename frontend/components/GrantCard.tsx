@@ -22,9 +22,9 @@ export default function GrantCard({ grant }: GrantCardProps) {
           {grant.region && (
             <p className="text-sm text-neutral-500 mt-1">{grant.region}</p>
           )}
-          {grant.track && (
+          {grant.theme && (
             <p className="mt-2 inline-flex items-center px-2 py-1 text-xs font-semibold bg-bnb-yellow/10 text-bnb-yellow border border-bnb-yellow/20">
-              {grant.track}
+              {grant.theme}
             </p>
           )}
         </div>

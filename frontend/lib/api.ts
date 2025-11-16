@@ -39,7 +39,7 @@ export interface Grant {
   title?: string;
   abstract?: string;
   region?: string;
-  track?: string;
+  theme?: string;
   impactSummary?: string;
   regionalFocus?: string;
   communityImpact?: string;

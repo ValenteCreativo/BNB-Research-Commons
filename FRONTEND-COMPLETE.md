@@ -1,6 +1,6 @@
 # ✅ BNB Research Commons - Complete Frontend Delivered
 
-**Regional Impact-focused Next.js 14 frontend** for autonomous research funding system.
+**Migration & safety-focused Next.js 14 frontend** for autonomous research funding system.
 
 ---
 
@@ -600,7 +600,7 @@ Set environment variable:
 **What makes this special:**
 
 1. **Focused** - No bloat, just essentials
-2. **Impact-Driven** - Highlights LATAM Regional Impact Track narratives
+2. **Impact-Driven** - Highlights LATAM migration, remittance, and safety narratives
 3. **Autonomous** - Reflects the protocol's nature
 4. **Functional** - Every feature works
 5. **Complete** - Nothing missing

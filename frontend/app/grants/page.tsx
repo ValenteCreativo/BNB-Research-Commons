@@ -56,7 +56,7 @@ export default function GrantsPage() {
           {isDemoMode && (
             <div className="mt-4 p-4 bg-bnb-yellow/10 border border-bnb-yellow/30">
               <p className="text-sm text-bnb-yellow font-medium">
-                Demo Mode: Showing Regional Impact Track pilots focused on LATAM priorities and community-owned research collaborations.
+                Demo Mode: Showing mock data because no live grants are published yet—use this to preview how migration, remittance, and safety projects will appear.
               </p>
             </div>
           )}

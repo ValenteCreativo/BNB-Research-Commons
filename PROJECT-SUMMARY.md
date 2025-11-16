@@ -368,7 +368,7 @@ Each document serves a specific purpose:
 ## ✨ What Makes This Special
 
 1. **Focused:** No bloat, no unnecessary features
-2. **Regional Impact:** Built to spotlight LATAM priorities
+2. **Community Impact:** Built to spotlight migration, remittance, and safety priorities
 3. **Autonomous:** No human gatekeepers
 4. **Practical:** Works out of the box
 5. **Extensible:** Easy to customize

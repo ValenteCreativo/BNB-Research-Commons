@@ -170,34 +170,34 @@ export default function HomePage() {
         </div>
       </Section>
 
-      {/* Regional Impact Track Section */}
+      {/* Demo Reference Section */}
       <Section
-        title="Regional Impact Track (Demo)"
-        description="Demo mode highlights LATAM priorities—climate resilience, circular economies, and community science powering treasury-backed grants."
+        title="Demo Reference Grants"
+        description="Mock data highlights how the system could power migration support, remittance verification, and safety intelligence while production datasets are still onboarding."
         className="border-t border-white/5"
       >
         <div className="grid md:grid-cols-3 gap-6 mt-8">
           <div className="p-6 bg-white/5 border border-white/10">
-            <h3 className="text-lg font-semibold text-bnb-yellow mb-3">Southern Cone Labs</h3>
+            <h3 className="text-lg font-semibold text-bnb-yellow mb-3">Migration & Remittances</h3>
             <p className="text-neutral-300 text-sm leading-relaxed">
-              Open science commons linking Patagonia research centers with civic organizations to publish climate-tech IP on-chain.
+              Safe-arrival attestations unlock instant remittance releases for families spread between Mexico and the United States.
             </p>
           </div>
           <div className="p-6 bg-white/5 border border-white/10">
-            <h3 className="text-lg font-semibold text-bnb-yellow mb-3">Amazon Basin Stewards</h3>
+            <h3 className="text-lg font-semibold text-bnb-yellow mb-3">Transit Safety</h3>
             <p className="text-neutral-300 text-sm leading-relaxed">
-              Indigenous rangers receive instant payouts once AI verifies biodiversity milestones across Brazil and Peru.
+              Shelters across the Darién Gap get paid when they report verified checkpoints, reducing kidnappings and extortion.
             </p>
           </div>
           <div className="p-6 bg-white/5 border border-white/10">
-            <h3 className="text-lg font-semibold text-bnb-yellow mb-3">Caribbean & Andes Cooperatives</h3>
+            <h3 className="text-lg font-semibold text-bnb-yellow mb-3">Maritime Protection</h3>
             <p className="text-neutral-300 text-sm leading-relaxed">
-              Water security, biofabrication, and housing pilots in Mexico, Colombia, and Ecuador share the same treasury rails.
+              Caribbean coast guards monitor tamper-proof SOS beacons to track boats carrying migrants and remittances.
             </p>
           </div>
         </div>
         <p className="mt-6 text-sm text-neutral-400">
-          Toggle Demo Mode to explore these reference projects built for the Regional Impact Track and see how milestones release autonomous funding.
+          Toggle Demo Mode to explore the placeholder grants until live submissions flow through the platform.
         </p>
       </Section>
 
